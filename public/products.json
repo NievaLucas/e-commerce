@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "name": "Auriculares PRO",
+    "price": 120.000,
+    "description": "Auriculares modelos PRO, con 40hs de bateria y sonido premium.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3"
+  },
+  {
+    "id": 2,
+    "name": "Laptop",
+    "price": 600.000,
+    "description": "Laptop ultra fina, con 512gb de capacidad.",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3"
+  },
+  {
+    "id": 3,
+    "name": "Smart Watch Series 8",
+    "price": 300.00,
+    "description": "Smart Watch con las ultimas tecnologias del mercado.",
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3"
+  },
+  {
+    "id": 4,
+    "name": "Teclado Mecanico",
+    "price": 150.000,
+    "description": "Teclado mecanico ultra silencioso, para una mejor experiencia.",
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3"
+  },
+  {
+    "id": 5,
+    "name": "Mouse Gaming",
+    "price": 60.000,
+    "description": "Mouse gaming ultra ligero, con una alta tasa de respuesta.",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3"
+  },
+  {
+    "id": 6,
+    "name": "Monitor",
+    "price": 100.000,
+    "description": "Monitor de 27 pulgadas, con 75hz de refresco.",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3"
+  }
+]
+  
